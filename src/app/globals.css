@@ -24,3 +24,26 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ===== GLOBAL INPUT FIX ===== */
+
+input,
+textarea,
+select {
+  background-color: white !important;
+  color: #111827 !important;
+  /* gray-900 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af !important;
+  /* gray-400 */
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
